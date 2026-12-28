@@ -23,11 +23,11 @@ The goal is to help Santa navigate through icicles without crashing. Each obstac
 ## What I Added
 
 - Christmas-themed background featuring Santa and icy obstacles.
-- Custom player movement using gravity and flap mechanics inspired by the guide.
+- Player movement using gravity and flap mechanics inspired by the guide.
 - Real time generated obstacles.
 - Dynamic camera movement and looping background.
 - Real-time scoring system.
-- Sound effects for jumping, scoring, and crashing*.
+- **Sound effects for jumping, scoring, and crashing**.
 - Game over and restart functionality.
 - Uploaded it to itch for live demo.
 
